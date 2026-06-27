@@ -1,0 +1,6 @@
+{
+  "name": "Snake Game for Android",
+  "description": "A highly-polished, responsive Snake game optimized for Android and mobile web devices, featuring classic and modern skins, intuitive touch and virtual d-pad controls, retro sound effects, stats tracking, and customizable speeds.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
